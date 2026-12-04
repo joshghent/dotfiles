@@ -18,11 +18,8 @@ Host *
 	# know about this. Deliberately no IdentityFile: 1Password serves the keys.
 	IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
 {{- else }}
-	# No 1Password agent here — its Linux app needs a desktop session, and this
-	# box is headless. So keys live on disk instead, and AddKeysToAgent hands
-	# the decrypted key to the persistent ssh-agent user service (see
-	# dot_config/systemd/user/ssh-agent.service). That makes the passphrase a
-	# once-per-boot prompt rather than a once-per-connection one.
-	AddKeysToAgent yes
-	IdentityFile ~/.ssh/id_ed25519
+	# No 1Password agent here: its Linux app needs a desktop session, and this
+	# box is headless. Keys live on a YubiKey. Run `ssh-add -K` once per boot to
+	# load its resident keys into the persistent ssh-agent user service (see
+	# dot_config/systemd/user/ssh-agent.service). No private key sits on disk.
 {{- end }}

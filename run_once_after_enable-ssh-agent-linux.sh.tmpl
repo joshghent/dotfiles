@@ -25,7 +25,7 @@ systemctl --user disable --now ssh-agent.service 2>/dev/null || true
 systemctl --user enable --now ssh-agent.service
 
 echo "ssh-agent user service enabled (socket: \${XDG_RUNTIME_DIR}/ssh-agent.socket)."
-echo "Run 'ssh-add ~/.ssh/id_ed25519' once to cache your passphrase for this boot."
+echo "Insert your YubiKey and run 'ssh-add -K' once per boot to load its resident keys."
 {{ else -}}
 echo "Skipping: ssh-agent service is Linux-only (macOS uses the login keychain)."
 {{ end -}}
