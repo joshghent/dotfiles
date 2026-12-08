@@ -54,5 +54,25 @@ end
 # package.json into any dir an agent runs yarn in (mise's node ships corepack).
 set -gx COREPACK_ENABLE_AUTO_PIN 0
 
+set -gx DO_NOT_TRACK 1
+set -gx HOMEBREW_NO_ANALYTICS 1
+set -gx DOTNET_CLI_TELEMETRY_OPTOUT 1
+set -gx AZURE_CORE_COLLECT_TELEMETRY 0
+set -gx NEXT_TELEMETRY_DISABLED 1
+set -gx NUXT_TELEMETRY_DISABLED 1
+set -gx ASTRO_TELEMETRY_DISABLED 1
+set -gx GATSBY_TELEMETRY_DISABLED 1
+set -gx STORYBOOK_DISABLE_TELEMETRY 1
+set -gx TURBO_TELEMETRY_DISABLED 1
+set -gx VERCEL_TELEMETRY_DISABLED 1
+set -gx WRANGLER_SEND_METRICS false
+set -gx CHECKPOINT_DISABLE 1
+set -gx INFRACOST_SELF_HOSTED_TELEMETRY false
+set -gx SAM_CLI_TELEMETRY 0
+set -gx HF_HUB_DISABLE_TELEMETRY 1
+set -gx PIP_DISABLE_PIP_VERSION_CHECK 1
+set -gx NPM_CONFIG_UPDATE_NOTIFIER false
+set -gx DENO_NO_UPDATE_CHECK 1
+
 # Load common functions and aliases
 source ~/.config/fish/conf.d/aliases.fish
