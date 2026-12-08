@@ -5,7 +5,6 @@ packages:
     # formulae are listed; brew resolves dependencies itself.
     taps:
       - felixkratz/formulae
-      - antoniorodr/memo
       - laurentftech/ntfy-macos
       - mike-engel/jwt-cli
       - nikitabobko/tap
@@ -48,9 +47,7 @@ packages:
       - istioctl
       - k6
       - laurentftech/ntfy-macos/ntfy-macos
-      - mcp-publisher
       - mdcat
-      - antoniorodr/memo/memo
       - mike-engel/jwt-cli/jwt-cli
       - minikube
       - mise
@@ -109,6 +106,7 @@ packages:
       - cursor
       - discord
       - dropbox
+      - firefox
       - fluidvoice
       - font-fira-code
       - font-fontawesome
@@ -130,11 +128,8 @@ packages:
       - iterm2
       - jan
       - jellyfin
-      - grok-build-app
       - hermes-desktop
       - jordanbaird-ice
-      - karabiner-elements
-      - librewolf
       - kitty
       - leapp
       - libreoffice
@@ -162,6 +157,7 @@ packages:
       - steam
       - stremio
       - syncthing-app
+      - tailscale-app
       - tableplus
       - telegram
       - thunderbird
