@@ -130,6 +130,7 @@ packages:
       - jellyfin
       - hermes-desktop
       - jordanbaird-ice
+      - librewolf
       - kitty
       - leapp
       - libreoffice
@@ -152,6 +153,7 @@ packages:
       - sf-symbols
       - signal
       - slack
+      - sol
       - spotify
       - standard-notes
       - steam
