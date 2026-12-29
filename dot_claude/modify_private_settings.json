@@ -1,0 +1,9 @@
+{{- /* chezmoi:modify-template */ -}}
+{{- $defaults := includeTemplate "claude_settings.json" . -}}
+{{- if .chezmoi.stdin | trim -}}
+{{- $settings := .chezmoi.stdin | fromJson -}}
+{{- $statusLine := index ($defaults | fromJson) "statusLine" -}}
+{{- $settings | setValueAtPath "statusLine" $statusLine | toPrettyJson -}}
+{{- else -}}
+{{- $defaults -}}
+{{- end -}}
